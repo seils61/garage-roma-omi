@@ -544,6 +544,22 @@
     "data_email": "Wed, 29 Jul 2026 05:20:30 +0000"
   },
   {
+    "titolo": "Garage - Box via Raciliana, Colli Portuensi - Casaletto, Roma﻿",
+    "zona_annuncio": "Colli Portuensi - Casaletto",
+    "zona_omi": "COLLI PORTUENSI (PIAZZALE EUGENIO MORELLI)",
+    "tipo_match_zona": "keyword",
+    "portale": "immobiliare",
+    "prezzo": 26000,
+    "superficie_mq": 17,
+    "prezzo_mq": 1529.0,
+    "omi_min_mq": 1250.0,
+    "omi_max_mq": 1850.0,
+    "sconto_pct": -22.3,
+    "valutazione": "in_linea",
+    "link": "https://clicks.immobiliare.it/f/a/jkhyEgioglHX-tQvVIXqLQ~~/AAAHahA~/y9EQzVY-IxR8ecjMVsUJqt29VJowbUgBEVoRVyNS9qk9StHVJ1pE4VvDQkhbHz9k5bLHq4cmR08EJ-ZRTC3XFcUyMl1wqSTj-cUnpo9zR3xcQvUMHvxIGc3I5f6SKw_amr9JA5UItJ__Zv1oorNi9D5AqZSPKmiAr9d86Mtff7_tse2YwR3TelHHc7fmUcnN7_wC5pAF3TSJtx2yCQ329FXVul1YZUtRzRDZNsATxWo3Fjfn6u1NN2BZo77Z6Pzj",
+    "data_email": "Sun, 29 Nov 2026 05:48:03 +0000"
+  },
+  {
     "titolo": "Garage - Box via Lorenzo Rocci 67, Colli Portuensi - Casaletto, Roma﻿",
     "zona_annuncio": "Colli Portuensi - Casaletto",
     "zona_omi": "COLLI PORTUENSI (PIAZZALE EUGENIO MORELLI)",
@@ -42942,5 +42958,21 @@
     "valutazione": "prezzo_mq_mancante",
     "link": "https://www.idealista.it/immobile/37632434/",
     "data_email": "Sat, 28 Nov 2026 15:24:12 +0100 (CET)"
+  },
+  {
+    "titolo": "Garage in Via Carlo Conti Rossini, 39, Ardeatino, Roma",
+    "zona_annuncio": "Ardeatino",
+    "zona_omi": "ARDEATINO OTTAVO COLLE (VIA DEL SERAFICO)",
+    "tipo_match_zona": "parziale",
+    "portale": "idealista",
+    "prezzo": null,
+    "superficie_mq": null,
+    "prezzo_mq": null,
+    "omi_min_mq": 1250.0,
+    "omi_max_mq": 1800.0,
+    "sconto_pct": null,
+    "valutazione": "prezzo_mq_mancante",
+    "link": "https://www.idealista.it/immobile/35740291/",
+    "data_email": "Sat, 28 Nov 2026 18:30:24 +0100 (CET)"
   }
 ]
