@@ -27048,5 +27048,395 @@
     "data_email": "Mon, 30 Nov 2026 16:52:48 +0100 (CET)",
     "portale": "idealista",
     "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage - Box via Saint Vincent 3, Cortina d'Ampezzo, Roma﻿",
+    "prezzo": 9000,
+    "superficie_mq": 17,
+    "zona": "Cortina d'Ampezzo",
+    "link": "https://clicks.immobiliare.it/f/a/RqINaj0BVSFMCmVezx2bWA~~/AAAHahA~/Cl6lgNFuph9kJ_a3hPKomWXfnL-PeeKNz4ei0t0dqlfoeUoxlR69y7uHMfUTUbZrtUJJ9Y1QN3j7NvK85Ho2loyB5_76ktdlfu4TqKMNl1Xm7sAREuOm6aOX2CCkT-Jw3GLoUlcCwAHMT7ojfPaWlex95E7HbU09r7fg2beU9epBQNwPii26qSjBQ8PHw3HaF7RIP6xkdNwV46_J_eNPrDZOtfrjTN7nx_u5T7y04GmVRLPoDaG4jp8RFP-cEnu8",
+    "data_email": "Tue, 01 Dec 2026 06:04:59 +0000",
+    "portale": "immobiliare",
+    "oggetto_email": " 10 nuovi annunci per la tua ricerca 🔔 : Immobili in vendita a Roma "
+  },
+  {
+    "titolo": "Garage in Via della Riserva del Fontanile, 34, Casal Selce, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Selce",
+    "link": "https://www.idealista.it/immobile/37654334/",
+    "data_email": "Tue, 1 Dec 2026 08:26:38 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Pollutri, 6, Lunghezza - Villaggio Prenestino, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Lunghezza - Villaggio Prenestino",
+    "link": "https://www.idealista.it/immobile/37654921/",
+    "data_email": "Tue, 1 Dec 2026 09:25:52 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Carlo Marenco di Moriondo, 73, Ostia Ponente, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Ostia Ponente",
+    "link": "https://www.idealista.it/immobile/37655205/",
+    "data_email": "Tue, 1 Dec 2026 09:51:58 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Prenestina, Collatino, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Collatino",
+    "link": "https://www.idealista.it/immobile/37650936/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Prenestina, Collatino, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Collatino",
+    "link": "https://www.idealista.it/immobile/37650922/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Sabaudia, Collatino, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Collatino",
+    "link": "https://www.idealista.it/immobile/37650853/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via dei Gozzadini, 62, Aurelio - Gregorio VII, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Aurelio - Gregorio VII",
+    "link": "https://www.idealista.it/immobile/37650446/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650341/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650340/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650324/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650322/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650311/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Giuseppe Berto, 7, Ardeatino, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Ardeatino",
+    "link": "https://www.idealista.it/immobile/37650299/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650265/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650263/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650261/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650260/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650251/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650250/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650248/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pallanza, 57, Selva Candida - Selva Nera, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Selva Candida - Selva Nera",
+    "link": "https://www.idealista.it/immobile/37650247/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650242/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37650241/",
+    "data_email": "Tue, 1 Dec 2026 09:54:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via degli Orti di Malabarba, 29, Casal Bertone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Bertone",
+    "link": "https://www.idealista.it/immobile/37655912/",
+    "data_email": "Tue, 1 Dec 2026 10:31:25 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Teodorico, Bologna, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Bologna",
+    "link": "https://www.idealista.it/immobile/37656054/",
+    "data_email": "Tue, 1 Dec 2026 10:45:13 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via degli Orti di Malabarba, 29, Casal Bertone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Bertone",
+    "link": "https://www.idealista.it/immobile/37656043/",
+    "data_email": "Tue, 1 Dec 2026 10:45:13 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via degli Orti di Malabarba, 29, Casal Bertone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Bertone",
+    "link": "https://www.idealista.it/immobile/37656112/",
+    "data_email": "Tue, 1 Dec 2026 10:58:51 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via degli Orti di Malabarba, 29, Casal Bertone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Bertone",
+    "link": "https://www.idealista.it/immobile/37656385/",
+    "data_email": "Tue, 1 Dec 2026 11:11:18 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Prenestina, 651, Tor Sapienza, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Tor Sapienza",
+    "link": "https://www.idealista.it/immobile/33686216/",
+    "data_email": "Tue, 1 Dec 2026 11:18:11 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Diminuzione di prezzo per la tua ricerca: Garage o posti auto a\r\n Roma!"
+  },
+  {
+    "titolo": "Garage in Via degli Orti di Malabarba, 29, Casal Bertone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Bertone",
+    "link": "https://www.idealista.it/immobile/37656513/",
+    "data_email": "Tue, 1 Dec 2026 11:21:44 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Moliterno, 7, Appio Pignatelli - Quarto Miglio - Statuar...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/31814598/",
+    "data_email": "Tue, 1 Dec 2026 11:47:55 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Diminuzione di prezzo per la tua ricerca: Garage o posti auto a\r\n Roma!"
+  },
+  {
+    "titolo": "Garage in Via Sirmione, 55, Labaro - Prima Porta, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Labaro - Prima Porta",
+    "link": "https://www.idealista.it/immobile/37658732/",
+    "data_email": "Tue, 1 Dec 2026 13:36:09 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Ettore Pinelli, 61, Infernetto, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Infernetto",
+    "link": "https://www.idealista.it/immobile/37658870/",
+    "data_email": "Tue, 1 Dec 2026 13:51:49 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Emilio Longoni, 11, Tor Sapienza, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Tor Sapienza",
+    "link": "https://www.idealista.it/immobile/37659695/",
+    "data_email": "Tue, 1 Dec 2026 15:27:02 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Emilio Longoni, 11, Tor Sapienza, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Tor Sapienza",
+    "link": "https://www.idealista.it/immobile/37659666/",
+    "data_email": "Tue, 1 Dec 2026 15:27:18 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Casilina, 1836, Borghesiana - Finocchio, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Borghesiana - Finocchio",
+    "link": "https://www.idealista.it/immobile/37660521/",
+    "data_email": "Tue, 1 Dec 2026 16:24:43 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Casilina, 1836, Borghesiana - Finocchio, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Borghesiana - Finocchio",
+    "link": "https://www.idealista.it/immobile/37660506/",
+    "data_email": "Tue, 1 Dec 2026 16:24:43 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via San Felice Circeo, 10, Tomba di Nerone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Tomba di Nerone",
+    "link": "https://www.idealista.it/immobile/37661448/",
+    "data_email": "Tue, 1 Dec 2026 17:21:32 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
   }
 ]
