@@ -29798,5 +29798,395 @@
     "data_email": "Wed, 9 Dec 2026 12:17:03 +0100 (CET)",
     "portale": "idealista",
     "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage - Box via Marcello II 24, Gregorio VII - Piccolomini, Roma﻿",
+    "prezzo": 50000,
+    "superficie_mq": 24,
+    "zona": "Gregorio VII - Piccolomini",
+    "link": "https://clicks.immobiliare.it/f/a/NNyXHwUBrPJih99HOyvn7g~~/AAAHahA~/AyupskANasYGxTDpt80r_9TTsz90kPER35TcF2JQtXMgENuh4Gv0aRvB_ssfA8hdt3Gx2DtnZfYdhuLkPrr9jcvRC6M9ZYPNuRjuqrnotY-bU_vwkArSraIzHMgZpLqLQIdOLIbX31w3iShAPbmydfjrV5k6rjyhOBiE13YGdLbvTiK-KlfU9Re-vBbXQITsCJ9UVfV_My67u0avfcgn798zc4FmeXJlidwvg11HHwFSjtdRuxhwpcUuJK1WFQXU",
+    "data_email": "Thu, 10 Dec 2026 06:06:43 +0000",
+    "portale": "immobiliare",
+    "oggetto_email": " 7 nuovi annunci per la tua ricerca 🔔 : Immobili in vendita a Roma "
+  },
+  {
+    "titolo": "Garage in Via Don Rua, 10, Furio Camillo, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Furio Camillo",
+    "link": "https://www.idealista.it/immobile/37758371/",
+    "data_email": "Thu, 10 Dec 2026 07:54:56 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Don Rua, 12, Furio Camillo, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Furio Camillo",
+    "link": "https://www.idealista.it/immobile/37758279/",
+    "data_email": "Thu, 10 Dec 2026 07:54:57 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Don Rua, 12, Furio Camillo, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Furio Camillo",
+    "link": "https://www.idealista.it/immobile/37758381/",
+    "data_email": "Thu, 10 Dec 2026 07:55:16 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Don Rua, 10, Furio Camillo, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Furio Camillo",
+    "link": "https://www.idealista.it/immobile/37758338/",
+    "data_email": "Thu, 10 Dec 2026 07:55:16 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Vincenzo Sartori, 105, Montespaccato, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Montespaccato",
+    "link": "https://www.idealista.it/immobile/37758583/",
+    "data_email": "Thu, 10 Dec 2026 08:08:56 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via degli Olmi, Alessandrino, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Alessandrino",
+    "link": "https://www.idealista.it/immobile/37758678/",
+    "data_email": "Thu, 10 Dec 2026 08:19:54 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via San Godenzo, 191, Cassia - San Godenzo, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Cassia - San Godenzo",
+    "link": "https://www.idealista.it/immobile/37759231/",
+    "data_email": "Thu, 10 Dec 2026 09:05:00 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Roberto Ago, 50, Aurelia - Val Cannuta - Ergifee, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Aurelia - Val Cannuta - Ergifee",
+    "link": "https://www.idealista.it/immobile/37759742/",
+    "data_email": "Thu, 10 Dec 2026 09:58:56 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Carlo Bernari s.n.c, Casal Boccone, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Casal Boccone",
+    "link": "https://www.idealista.it/immobile/37759733/",
+    "data_email": "Thu, 10 Dec 2026 10:01:49 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via Basilio Puoti, 40, Monte Mario, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Monte Mario",
+    "link": "https://www.idealista.it/immobile/37755819/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755530/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Mar della Cina, 177, Eur Torrino - Tor di Valle, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Eur Torrino - Tor di Valle",
+    "link": "https://www.idealista.it/immobile/37755523/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Mar della Cina, 177, Eur Torrino - Tor di Valle, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Eur Torrino - Tor di Valle",
+    "link": "https://www.idealista.it/immobile/37755521/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755520/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755515/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755514/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Mar della Cina, 177, Eur Torrino - Tor di Valle, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Eur Torrino - Tor di Valle",
+    "link": "https://www.idealista.it/immobile/37755510/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755506/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755504/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755502/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Mar della Cina, 177, Eur Torrino - Tor di Valle, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Eur Torrino - Tor di Valle",
+    "link": "https://www.idealista.it/immobile/37755499/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755497/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755495/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755458/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Viale della Grande Muraglia, 484, Eur Torrino - Tor di Valle...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37755417/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Casilina s.n.c, San Giovanni, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "San Giovanni",
+    "link": "https://www.idealista.it/immobile/37750195/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Decimo Laberio, 17, Appiano, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Appiano",
+    "link": "https://www.idealista.it/immobile/37750137/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Giovanni Vestri, 26, Colli Portuensi, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Colli Portuensi",
+    "link": "https://www.idealista.it/immobile/37750122/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via del Passo del lupo s.n.c, Castelverde, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Castelverde",
+    "link": "https://www.idealista.it/immobile/37748960/",
+    "data_email": "Thu, 10 Dec 2026 10:08:34 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Riepilogo giornaliero dei nuovi annunci"
+  },
+  {
+    "titolo": "Garage in Via Pietro de Cristofaro, 55, Degli Eroi, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Degli Eroi",
+    "link": "https://www.idealista.it/immobile/37759850/",
+    "data_email": "Thu, 10 Dec 2026 10:10:26 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Piazza Pio XI, 62, Aurelio - Gregorio VII, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Aurelio - Gregorio VII",
+    "link": "https://www.idealista.it/immobile/37759931/",
+    "data_email": "Thu, 10 Dec 2026 10:10:54 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Via delle Calasanziane, Primavalle, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Primavalle",
+    "link": "https://www.idealista.it/immobile/34174569/",
+    "data_email": "Thu, 10 Dec 2026 11:50:57 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Diminuzione di prezzo per la tua ricerca: Garage o posti auto a\r\n Roma!"
+  },
+  {
+    "titolo": "Garage in Via delle Calasanziane, Primavalle, Roma",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "Primavalle",
+    "link": "https://www.idealista.it/immobile/34567260/",
+    "data_email": "Thu, 10 Dec 2026 11:53:58 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Diminuzione di prezzo per la tua ricerca: Garage o posti auto a\r\n Roma!"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37761505/",
+    "data_email": "Thu, 10 Dec 2026 12:05:44 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37761516/",
+    "data_email": "Thu, 10 Dec 2026 12:05:46 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37761518/",
+    "data_email": "Thu, 10 Dec 2026 12:05:49 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37761517/",
+    "data_email": "Thu, 10 Dec 2026 12:05:49 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
+  },
+  {
+    "titolo": "Garage in Viale Italo Calvino, 49, Fonte Ostiense - Laurentino - Acqua...",
+    "prezzo": null,
+    "superficie_mq": null,
+    "zona": "",
+    "link": "https://www.idealista.it/immobile/37761603/",
+    "data_email": "Thu, 10 Dec 2026 12:07:09 +0100 (CET)",
+    "portale": "idealista",
+    "oggetto_email": "Nuovo garage per la tua ricerca: Garage o posti auto a Roma!"
   }
 ]
